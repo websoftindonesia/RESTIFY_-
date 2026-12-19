@@ -251,3 +251,8 @@ label.f :is(input,select,textarea):focus-visible{outline:3px solid var(--moon);o
  body:has(#v-catatan:not([hidden])) #cf{right:max(4px,env(safe-area-inset-right));width:44px;height:44px}
  body:has(#v-catatan:not([hidden])) #top{left:max(4px,env(safe-area-inset-left));width:44px;height:44px}
 }
+
+.footer-social{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.55rem}
+.footer-social a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;color:var(--acc);background:var(--bg)}
+.footer-social a:is(:hover,:focus-visible){color:var(--onacc);background:var(--acc);border-color:var(--acc)}
+.footer-social a:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
