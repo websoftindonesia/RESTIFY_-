@@ -595,7 +595,17 @@ addEventListener("keydown",e=>{if(e.key==="Escape")end()});
 </section>
 
 <section class="view" id="v-edukasi" hidden>
-<h2>Edukasi kesehatan</h2><p>Temukan bacaan tentang tidur dan aktivitas fisik. Pilih gambar atau judul untuk membaca artikelnya.</p><div class="library-tools">
+<div class="vista library" style="--sky:#435498"><div><h2>Edukasi kesehatan</h2><p>Jelajahi bacaan tentang tidur dan aktivitas fisik.</p></div>
+ <svg viewBox="0 0 380 160" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
+ <g fill="#fff" opacity=".75"><circle cx="143" cy="29" r="2"/><circle cx="208" cy="64" r="1.5"/><circle cx="329" cy="24" r="1.5"/><path d="M192 16l2 7 6 2-6 2-2 7-2-7-6-2 6-2zm151 33 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
+ <circle cx="266" cy="63" r="64" fill="white" opacity=".06"/><circle cx="266" cy="63" r="49" fill="white" opacity=".1"/>
+ <circle cx="266" cy="68" r="34" fill="#ffdb98"/>
+ <path fill="#7cdbd4" d="M40 160Q142 50 220 91T380 61V160Z"/>
+ <path fill="#319ca8" d="M0 160Q92 96 184 119T380 80V160Z"/>
+ <path fill="#12577a" d="M76 160Q150 110 212 128T380 98V160Z"/>
+ <path fill="#0b3454" d="M145 160Q216 154 276 128T380 119V160Z"/>
+ <path fill="#0b3454" d="M317 120l13-25h-7l11-25 11 25h-7l14 25zm-27 11 10-19h-5l9-19 9 19h-5l10 19z"/>
+ </svg></div><div class="library-tools">
 <label class="search"><svg class="ic" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input aria-label="Cari artikel" id="qs" type="search" placeholder="Cari artikel"></label>
 <div class="tabs" id="filt" role="group" aria-label="Filter topik"><button data-k="Semua" aria-pressed="true">Semua</button><button data-k="Tidur" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg> Tidur</button><button data-k="Aktivitas" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-run"/></svg> Aktivitas</button></div>
 </div><div class="stories" id="arts"></div><p class="sr-only" role="status" id="articleCount"></p>
@@ -605,11 +615,31 @@ addEventListener("keydown",e=>{if(e.key==="Escape")end()});
 </section>
 
 <section class="view" id="v-catatan" hidden>
-<h2>Catatan harian</h2><div id="catBody"></div>
+<div class="vista journal" style="--sky:#176695"><div><h2>Catatan harian</h2><p>Catat waktu tidur dan aktivitasmu hari ini.</p></div>
+ <svg viewBox="0 0 380 160" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
+ <g fill="#fff" opacity=".75"><circle cx="143" cy="29" r="2"/><circle cx="208" cy="64" r="1.5"/><circle cx="329" cy="24" r="1.5"/><path d="M192 16l2 7 6 2-6 2-2 7-2-7-6-2 6-2zm151 33 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
+ <circle cx="266" cy="63" r="64" fill="white" opacity=".06"/><circle cx="266" cy="63" r="49" fill="white" opacity=".1"/>
+ <path d="M280 32a33 33 0 1 0 19 46A34 34 0 0 1 280 32" fill="#fff4cc"/>
+ <path fill="#7cdbd4" d="M40 160Q142 50 220 91T380 61V160Z"/>
+ <path fill="#319ca8" d="M0 160Q92 96 184 119T380 80V160Z"/>
+ <path fill="#12577a" d="M76 160Q150 110 212 128T380 98V160Z"/>
+ <path fill="#0b3454" d="M145 160Q216 154 276 128T380 119V160Z"/>
+ <path fill="#0b3454" d="M317 120l13-25h-7l11-25 11 25h-7l14 25zm-27 11 10-19h-5l9-19 9 19h-5l10 19z"/>
+ </svg></div><div id="catBody"></div>
 </section>
 
 <section class="view" id="v-hasil" hidden>
-<h2>Hasil dan saran</h2><div id="hasilBody"></div>
+<div class="vista report" style="--sky:#147e78"><div><h2>Hasil dan saran</h2><p>Lihat pola tidur dan gerak dari tujuh catatan terakhirmu.</p></div>
+ <svg viewBox="0 0 380 160" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
+ <g fill="#fff" opacity=".75"><circle cx="143" cy="29" r="2"/><circle cx="208" cy="64" r="1.5"/><circle cx="329" cy="24" r="1.5"/><path d="M192 16l2 7 6 2-6 2-2 7-2-7-6-2 6-2zm151 33 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
+ <circle cx="266" cy="63" r="64" fill="white" opacity=".06"/><circle cx="266" cy="63" r="49" fill="white" opacity=".1"/>
+ <circle cx="266" cy="68" r="34" fill="#ffdb98"/>
+ <path fill="#7cdbd4" d="M40 160Q142 50 220 91T380 61V160Z"/>
+ <path fill="#319ca8" d="M0 160Q92 96 184 119T380 80V160Z"/>
+ <path fill="#12577a" d="M76 160Q150 110 212 128T380 98V160Z"/>
+ <path fill="#0b3454" d="M145 160Q216 154 276 128T380 119V160Z"/>
+ <path fill="#0b3454" d="M317 120l13-25h-7l11-25 11 25h-7l14 25zm-27 11 10-19h-5l9-19 9 19h-5l10 19z"/>
+ </svg></div><div id="hasilBody"></div>
 </section>
 
 <section class="view" id="v-proyek" hidden>
@@ -685,12 +715,20 @@ function mine(){return db.logs.filter(l=>l.uid===db.me).sort((a,b)=>b.tgl.locale
 function renderCat(){const u=me(),b=$("#catBody");
  if(!u||u.role==="admin"){b.innerHTML=gate("Catatan butuh akun pengguna");return}
  const today=dateKey();
- b.innerHTML=`<p>Isi sekali sehari. Mengisi tanggal yang sama akan memperbarui catatan sebelumnya. <br><small>${storageInfo()}</small></p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start">
- <form id="lf" class="card"><div class="two"><label class="f">Tanggal<input type="date" name="tgl" max="${today}" value="${today}" required></label><label class="f">Aktif bergerak (menit)<input type="number" name="aktif" min="0" max="600" value="30" required></label></div>
+ b.innerHTML=`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start">
+ <form id="lf" class="card"><h3><svg aria-hidden="true" class="ic"><use href="#i-note"/></svg> Jurnal harian</h3><p class="hint">Tanggal yang sama akan memperbarui catatan sebelumnya.</p><div class="two"><label class="f">Tanggal<input type="date" name="tgl" max="${today}" value="${today}" required></label><label class="f">Aktif bergerak (menit)<input type="number" name="aktif" min="0" max="600" value="30" required></label></div>
  <div class="two"><label class="f">Tidur pukul<input type="time" name="tidur" value="23:00" required></label><label class="f">Bangun pukul<input type="time" name="bangun" value="06:00" required></label></div>
- <label class="f">Kualitas tidur<select name="kual"><option value="1">1 – Sangat buruk</option><option value="2">2 – Buruk</option><option value="3" selected>3 – Cukup</option><option value="4">4 – Baik</option><option value="5">5 – Sangat baik</option></select></label>
- <label class="f">Catatan (opsional)<input name="cat" maxlength="120"></label><button class="btn">Simpan catatan</button><div class="msg" id="lm" role="status"></div></form>
- <div class="card tbl"><h3>Riwayat</h3><table><thead><tr><th>Tanggal</th><th>Tidur</th><th>Kualitas</th><th>Aktif</th><th></th></tr></thead><tbody>${mine().slice(0,30).map(l=>`<tr><td>${l.tgl}</td><td>${f1(dur(l))} jam</td><td>${l.kual}/5</td><td>${l.aktif} mnt</td><td><button class="btn alt" data-del="${l.tgl}" aria-label="Hapus catatan ${l.tgl}">Hapus</button></td></tr>`).join("")||'<tr><td colspan="5">Belum ada catatan. Isi formulir untuk memulai.</td></tr>'}</tbody></table></div></div>`;
+ <div class="sleep-total"><svg aria-hidden="true" class="ic"><use href="#i-moon"/></svg> Durasi tidur <output id="totalSleep"></output></div><label class="f">Kualitas tidur<select name="kual"><option value="1">1 – Sangat buruk</option><option value="2">2 – Buruk</option><option value="3" selected>3 – Cukup</option><option value="4">4 – Baik</option><option value="5">5 – Sangat baik</option></select></label>
+ <label class="f">Catatan (opsional)<input name="cat" maxlength="120"></label><button class="btn">Simpan catatan</button><div class="msg" id="lm" role="status"></div><small class="privacy"><svg aria-hidden="true" class="ic"><use href="#i-shield"/></svg><span>${storageInfo()}</span></small></form>
+ <div class="card tbl"><h3><svg aria-hidden="true" class="ic"><use href="#i-cal"/></svg> Riwayat</h3><table><thead><tr><th>Tanggal</th><th>Tidur</th><th>Kualitas</th><th>Aktif</th><th></th></tr></thead><tbody>${mine().slice(0,30).map(l=>`<tr><td>${l.tgl}</td><td>${f1(dur(l))} jam</td><td>${l.kual}/5</td><td>${l.aktif} mnt</td><td><button class="btn alt" data-del="${l.tgl}" aria-label="Hapus catatan ${l.tgl}">Hapus</button></td></tr>`).join("")||'<tr><td colspan="5">Belum ada catatan. Isi formulir untuk memulai.</td></tr>'}</tbody></table></div></div>`;
+ const form=$("#lf");
+ function showDuration(){
+   const {tidur,bangun}=form.elements;
+   const m=tidur.value && bangun.value ? Math.round(dur({tidur:tidur.value,bangun:bangun.value})*60) : null;
+   $("#totalSleep").value=m===null?"—":Math.floor(m/60)+" jam"+(m%60?" "+m%60+" mnt":"");
+ }
+ form.addEventListener("input",showDuration);
+ showDuration();
  $("#lf").onsubmit=async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target)),m=$("#lm");
   try{validateLog(d);const l=await api("/api/logs",{method:"PUT",body:d});db.logs=db.logs.filter(x=>x.tgl!==l.tgl);db.logs.push({...l,uid:db.me});renderCat();$("#lm").textContent="Catatan disimpan.";document.dispatchEvent(new Event("logsaved"))}catch(er){m.textContent=er.message;m.className="msg err"}};
  $$("[data-del]").forEach(x=>x.onclick=async()=>{try{await api("/api/logs/"+x.dataset.del,{method:"DELETE"});db.logs=db.logs.filter(l=>!(l.uid===db.me&&l.tgl===x.dataset.del));renderCat();if(typeof catX==="function")catX();if(typeof updateNF==="function")updateNF()}catch(er){alert(er.message)}});
@@ -698,7 +736,7 @@ function renderCat(){const u=me(),b=$("#catBody");
 function renderHasil(){const u=me(),b=$("#hasilBody");
  if(!u||u.role==="admin"){b.innerHTML=gate("Hasil butuh akun pengguna");return}
  const L=mine().slice(0,7).reverse();
- if(!L.length){b.innerHTML=`<div class="card gate"><h3>Belum ada data</h3><p>Isi minimal satu catatan harian untuk melihat hasil dan saran.</p><a class="btn" href="#catatan">Isi catatan</a></div>`;return}
+ if(!L.length){b.innerHTML=`<div class="card gate"><h3><svg aria-hidden="true" class="ic"><use href="#i-chart"/></svg> Mulai dari satu catatan</h3><p>Isi minimal satu catatan harian untuk melihat hasil dan saran.</p><a class="btn" href="#catatan">Isi catatan</a></div>`;return}
  const ds=L.map(dur),aS=avg(ds),aQ=avg(L.map(l=>l.kual)),aA=avg(L.map(l=>l.aktif));
  const bm=L.map(l=>{let m=mins(l.tidur);return m<720?m+1440:m}),dev=Math.max(...bm)-Math.min(...bm);
  const T=[];
