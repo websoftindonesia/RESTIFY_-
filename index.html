@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="public/assets/ikon.png">
 <meta name="theme-color" content="#2F78B5">
 <meta name="description" content="Catat pola tidur dan aktivitas harian, lihat perkembanganmu, dan baca tips untuk mahasiswa dan remaja.">
-<link rel="preload" as="font" href="public/assets/jakarta.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="style" href="public/restify.css">
 <link rel="preload" as="image" href="public/assets/lari-pagi.jpg?v=batur">
 <style>
 :root{--bg:#EDF6F9;--surf:#FFFFFF;--ink:#163D5C;--mute:#46647A;--line:#CFE3EA;--acc:#2F78B5;--onacc:#fff;--moon:#66C6C9;--mint:#25998A;--warn:#C2493D;color-scheme:light;
@@ -16,15 +16,15 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 :root[data-theme="dark"]{--bg:#0A1C2E;--surf:#112A42;--ink:#E7F3F9;--mute:#A2BDCE;--line:#244560;--acc:#6DB5E6;--onacc:#0A1C2E;--moon:#66C6C9;--mint:#62D4BE;--warn:#FF8A7A;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Figtree,system-ui,sans-serif;min-height:100vh}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--font);min-height:100vh}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surf);z-index:10}
-h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
+h1,h2,h3{font-family:var(--heading-font);line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
 h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:800}h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700}h3{font-size:1.15rem;font-weight:700}
 p{margin:0 0 1em;max-width:62ch}a{color:var(--acc)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--surf);border-bottom:1px solid var(--line);z-index:20}
 .bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.2rem}
-.brand{font:800 1.3rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none;display:flex;gap:.5rem;align-items:center}
+.brand{font:800 1.3rem var(--heading-font);color:var(--ink);text-decoration:none;display:flex;gap:.5rem;align-items:center}
 .brand i{width:1.3rem;height:1.3rem;border-radius:50%;background:var(--moon);box-shadow:inset -.45rem -.1rem 0 0 var(--surf),inset -.5rem -.1rem 0 .15rem var(--moon)}
 nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
 nav a{display:block;padding:.45rem .8rem;border-radius:2rem;text-decoration:none;color:var(--mute);font-weight:600;font-size:.95rem}
@@ -39,20 +39,20 @@ main{max-width:1100px;margin:auto;padding:2.5rem 1.2rem 4rem}
 @media(max-width:1040px){.hero{grid-template-columns:1fr}}
 .sky{background:var(--sky);color:#fff;border-radius:1.5rem;padding:1.6rem;position:relative;overflow:hidden}
 .sky::before{content:"";position:absolute;right:1.4rem;top:1.2rem;width:4.5rem;height:4.5rem;border-radius:50%;background:var(--moon);box-shadow:inset -1.6rem -.4rem 0 0 var(--sky),inset -1.8rem -.4rem 0 .5rem var(--moon)}
-.sky label{display:block;font-weight:600;margin:3rem 0 .4rem}.sky output{font:800 3.2rem "Bricolage Grotesque",sans-serif;display:block;line-height:1}
+.sky label{display:block;font-weight:600;margin:3rem 0 .4rem}.sky output{font:800 3.2rem var(--heading-font);display:block;line-height:1}
 .sky input[type=range]{width:100%;accent-color:var(--moon)}.sky p{margin:.8rem 0 0;color:#CDE4F0}
-.btn{display:inline-block;background:var(--acc);color:var(--onacc);border:0;border-radius:.7rem;padding:.7rem 1.2rem;font:600 1rem Figtree,sans-serif;cursor:pointer;text-decoration:none}
+.btn{display:inline-block;background:var(--acc);color:var(--onacc);border:0;border-radius:.7rem;padding:.7rem 1.2rem;font:600 1rem var(--font);cursor:pointer;text-decoration:none}
 .btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
 .card{background:var(--surf);border:1px solid var(--line);border-radius:1rem;padding:1.3rem}
 .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.stat b{display:block;font:800 2.4rem "Bricolage Grotesque",sans-serif;line-height:1.1}.stat span{color:var(--mute);font-size:.9rem}
+.stat b{display:block;font:800 2.4rem var(--heading-font);line-height:1.1}.stat span{color:var(--mute);font-size:.9rem}
 form{display:grid;gap:.9rem;max-width:520px}
 label.f{display:grid;gap:.3rem;font-weight:600;font-size:.92rem}
 input,select,textarea{font:inherit;padding:.6rem .7rem;border:1px solid var(--line);border-radius:.6rem;background:var(--bg);color:var(--ink);width:100%}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
 .chk{display:flex;gap:.6rem;font-size:.9rem;color:var(--mute);align-items:flex-start}.chk input{width:auto;margin-top:.3rem}
-.tabs{display:flex;gap:.4rem;margin-bottom:1rem}.tabs button{border:1px solid var(--line);background:none;color:var(--ink);padding:.5rem 1rem;border-radius:2rem;font:600 .95rem Figtree,sans-serif;cursor:pointer}.tabs button[aria-selected=true]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.tabs{display:flex;gap:.4rem;margin-bottom:1rem}.tabs button{border:1px solid var(--line);background:none;color:var(--ink);padding:.5rem 1rem;border-radius:2rem;font:600 .95rem var(--font);cursor:pointer}.tabs button[aria-selected=true]{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
 .msg{margin-top:.5rem;font-weight:600;color:var(--mint)}.msg.err{color:var(--warn)}
 details{background:var(--surf);border:1px solid var(--line);border-radius:1rem;padding:1rem 1.2rem;margin-bottom:.7rem}
 summary{cursor:pointer;font-weight:700;display:flex;justify-content:space-between;gap:1rem}summary small{color:var(--mute);font-weight:500}
@@ -66,7 +66,7 @@ ol.flow li{counter-increment:s;display:flex;gap:.8rem;align-items:center}ol.flow
 .gate{text-align:center;padding:3rem 1rem}.gate p{margin-inline:auto}
 dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:.5rem 1.2rem}dt{color:var(--mute)}dd{margin:0}
 @media(max-width:560px){dl{grid-template-columns:1fr}dt{margin-top:.5rem}}
-svg text{fill:var(--mute);font:11px Figtree,sans-serif}
+svg text{fill:var(--mute);font:11px var(--font)}
 footer{text-align:center;color:var(--mute);font-size:.85rem;padding:0 1rem 2rem}
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.4}
 main,footer{position:relative;z-index:1}
@@ -84,7 +84,7 @@ svg rect{transform-box:fill-box;transform-origin:bottom;animation:grow .8s backw
 .breath{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center}@media(max-width:680px){.breath{grid-template-columns:1fr}}
 .orbw{display:grid;place-items:center;height:240px;background:var(--sky);border-radius:1.2rem;position:relative}
 .orb{width:80px;height:80px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--moon),var(--acc));box-shadow:0 0 50px var(--acc);transition:transform 4s ease-in-out}
-.orbw b{position:absolute;bottom:1rem;color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-size:1.1rem}
+.orbw b{position:absolute;bottom:1rem;color:#fff;font-family:var(--heading-font);font-size:1.1rem}
 .sec{margin-top:3.5rem}
 .flip{perspective:900px;height:160px;padding:0;border:0;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer}
 .fi{position:relative;display:block;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}.flip[aria-pressed=true] .fi{transform:rotateY(180deg)}
@@ -103,7 +103,7 @@ ol.flow li.done::before{content:"";background:var(--mint) url("data:image/svg+xm
 .chip .ic{margin-right:.2rem}
 .tw{animation:tw 3s ease-in-out infinite alternate}@keyframes tw{from{opacity:.15}}
 body{font-weight:500}
-h1,h2{font-family:"Archivo Black","Bricolage Grotesque",sans-serif;font-weight:400;letter-spacing:-.035em;line-height:1.02}
+h1,h2{font-family:var(--heading-font);font-weight:400;letter-spacing:-.035em;line-height:1.02}
 h1{font-size:clamp(2.6rem,8vw,5.4rem)}h2{font-size:clamp(2rem,5vw,3.2rem)}h3{font-weight:800}
 nav a,.btn,summary,label.f,.tabs button{font-weight:700}
 .stat b{font-size:2.8rem;font-weight:800}
@@ -144,7 +144,7 @@ body,header,.card,details,.tip,.btn,input,select,textarea,.tg,.c{transition:back
 #cl{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem}
 .cm{max-width:86%;padding:.6rem .9rem;border-radius:1rem;animation:up .3s backwards;white-space:pre-wrap;line-height:1.45}.cm.bot{align-self:flex-start;background:var(--bg);border:2px solid var(--line);border-bottom-left-radius:.3rem}.cm.me{align-self:flex-end;background:var(--acc);color:var(--onacc);border-bottom-right-radius:.3rem}
 .ty i{display:inline-block;width:.5rem;height:.5rem;margin:0 .12rem;border-radius:50%;background:var(--mute);animation:tp 1s infinite}.ty i:nth-child(2){animation-delay:.15s}.ty i:nth-child(3){animation-delay:.3s}@keyframes tp{40%{transform:translateY(-.35rem)}}
-#cq{display:flex;gap:.4rem;flex-wrap:wrap;padding:0 1rem .6rem}#cq button{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2rem;padding:.3rem .75rem;font:700 .82rem Figtree,sans-serif;cursor:pointer}#cq button:hover{border-color:var(--acc)}
+#cq{display:flex;gap:.4rem;flex-wrap:wrap;padding:0 1rem .6rem}#cq button{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2rem;padding:.3rem .75rem;font:700 .82rem var(--font);cursor:pointer}#cq button:hover{border-color:var(--acc)}
 #cfm{display:flex;gap:.5rem;padding:.8rem;border-top:2px solid var(--line);max-width:none}#cfm .btn{padding:.5rem 1rem;box-shadow:3px 3px 0 var(--ink)}
 @media(max-width:560px){.cpan{right:.5rem;width:calc(100vw - 1rem)}}
 .gn>#gz{margin-left:auto}.gd.run button[aria-current=true]{background:linear-gradient(var(--acc),var(--acc)) left/0 100% no-repeat;animation:gp 4s linear forwards}@keyframes gp{to{background-size:100% 100%}}
@@ -199,7 +199,7 @@ fieldset.f{border:0;padding:0;margin:0;min-width:0}legend{font-weight:700;font-s
 .fi>span .ic{width:2.3rem;height:2.3rem;margin-right:.9rem}
 :root{--emb:url(public/assets/logo.webp)}
 
-.gb{display:flex;align-items:center;gap:.8rem;font:400 2.3rem "Archivo Black",sans-serif;letter-spacing:-.03em;color:var(--ink)}.gem{width:4.8rem;height:4.8rem;background:var(--emb) center/contain no-repeat}
+.gb{display:flex;align-items:center;gap:.8rem;font:400 2.3rem var(--heading-font);letter-spacing:-.03em;color:var(--ink)}.gem{width:4.8rem;height:4.8rem;background:var(--emb) center/contain no-repeat}
 select{-webkit-appearance:none;appearance:none;padding-right:2.8rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23163D5C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;background-size:1.1rem}
 html[data-theme=dark] select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E7F3F9' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
 .nf{gap:.4rem;padding:.2rem .8rem .2rem .45rem;border:2px solid var(--line);border-radius:2rem;margin-right:.9rem;font-size:.95rem}.nf b{font-variant-numeric:tabular-nums}
@@ -210,14 +210,6 @@ html[data-theme=dark] select{background-image:url("data:image/svg+xml,%3Csvg xml
 .pj{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));align-items:stretch}.pj .card h3{margin-bottom:.6rem}.pj .card>p{margin-bottom:.4rem}
 .kv{display:grid;grid-template-columns:1fr;gap:.85rem;margin:1rem 0 0}.kv>div{display:grid;gap:.15rem;padding-bottom:.85rem;border-bottom:1px solid var(--line)}.kv>div:last-child{border:0;padding-bottom:0}.kv dt{color:var(--mute);font-size:.82rem;font-weight:700}.kv dd{margin:0;font-weight:600;line-height:1.45}
 .chk2{list-style:none;padding:0;margin:.3rem 0 1rem;display:grid;gap:.7rem}.chk2 li{position:relative;padding-left:1.9rem;font-weight:600;line-height:1.45}.chk2 li::before{content:"";position:absolute;left:0;top:.12em;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/70% no-repeat}
-.tim{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1.2rem;margin-top:1.4rem}
-.tm{text-align:center;display:grid;gap:.45rem;justify-items:center;align-content:start;padding:1.6rem 1.3rem 1.3rem}.tm h3{margin:.5rem 0 0}.tr{color:var(--mute);font-weight:600;margin:0 0 .2rem;max-width:none}
-.tav{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid var(--ink);display:grid;place-items:center;background:var(--surf)}
-.tav.ini{background:linear-gradient(135deg,var(--acc),var(--sky));color:#fff;font:400 2.3rem "Archivo Black",sans-serif;letter-spacing:-.02em}
-.tsoc{display:grid;gap:.55rem;width:100%;margin-top:.9rem;padding-top:1rem;border-top:2px solid var(--line)}
-.soc2{display:flex;align-items:center;justify-content:center;gap:.55rem;padding:.55rem .9rem;border:2px solid var(--line);border-radius:2rem;text-decoration:none;color:var(--ink);font-weight:700;font-size:.92rem;min-width:0;transition:transform .2s,border-color .2s,background .2s}
-.soc2 span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.soc2 .ic{width:1.3rem;height:1.3rem;flex:none}a.soc2:hover{border-color:var(--acc);transform:translateY(-2px);background:var(--bg)}.soc2.off{color:var(--mute);font-weight:600;border-style:dashed}
-.tfg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;margin-bottom:1rem}.tfs{border:2px solid var(--line);border-radius:1rem;padding:1rem;display:grid;gap:.7rem;min-width:0;margin:0}.tfs legend{padding:0 .4rem;font-weight:800}
 .nf[hidden]{display:none}
 #v-proyek .ph{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}#v-proyek .ph img{aspect-ratio:16/10}
 @media(max-width:700px){#v-proyek .ph{grid-template-columns:1fr}}
@@ -232,13 +224,11 @@ body{min-height:100vh;min-height:100dvh;overflow-x:hidden}
 img,svg,video,iframe{max-width:100%}
 .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
 .hero-photo{width:100%;max-height:min(60vh,520px);object-fit:cover}
-.bar,main,.fw,.fb2{padding-left:max(1.2rem,env(safe-area-inset-left,0px));padding-right:max(1.2rem,env(safe-area-inset-right,0px))}
-@media(min-width:1400px){.bar,main,.fw,.fb2{max-width:1240px}}
-@media(max-width:1040px){nav.open{max-height:calc(100dvh - 5rem);overflow-y:auto}nav a{padding:.7rem .9rem}.hero{min-height:0;gap:1.5rem}}
+@media(max-width:1040px){nav.open{max-height:calc(100dvh - 5rem);overflow-y:auto}nav a{padding:.7rem .9rem}.hero{min-height:0}}
 @media(max-width:960px){.fw{grid-template-columns:1fr 1fr}.fw .loc{grid-column:1/-1}}
 @media(max-width:760px){.fw{grid-template-columns:1fr}main{padding-top:1.6rem;padding-bottom:3rem}.sec{margin-top:2.6rem}}
 @media(max-width:560px){
-.bar{padding-top:.5rem;padding-bottom:.5rem;gap:.3rem}.brand{font-size:1.15rem}.brand i{width:2rem;height:2rem}
+
 #navAkun span{display:none}.nf{margin-right:.3rem;padding-right:.6rem}
 .row>.btn{flex:1 1 100%;text-align:center}.btn,.tabs button,#burger,#tt{min-height:44px}
 .two{grid-template-columns:1fr}.gs{flex-basis:90%}.tabs{flex-wrap:wrap}
@@ -268,9 +258,9 @@ dialog#reader{max-width:calc(100vw - 1rem);max-height:calc(100dvh - 1rem);overfl
 .chip.best{animation:chipPulse 2.6s ease-in-out infinite}@keyframes chipPulse{50%{box-shadow:0 0 0 6px rgba(37,153,138,.2)}}
 .cv{animation:cvIn .5s backwards}@keyframes cvIn{from{opacity:0}}
 .cm{animation:cmPop .35s cubic-bezier(.2,1.4,.4,1) backwards}@keyframes cmPop{from{opacity:0;transform:scale(.85) translateY(8px)}}
-.tav{animation:avFloat 4s ease-in-out infinite alternate}.tm:nth-child(2) .tav{animation-delay:-1s}.tm:nth-child(3) .tav{animation-delay:-2s}.tm:nth-child(4) .tav{animation-delay:-3s}@keyframes avFloat{to{transform:translateY(-6px)}}
+.campus-mark{animation:avFloat 4s ease-in-out infinite alternate}@keyframes avFloat{to{transform:translateY(-6px)}}
 .tip{transition:transform .25s}.tip:hover{transform:translateX(6px)}
-@media(prefers-reduced-motion:reduce){.hero::before,.hero::after,.brand i,.sky::after,.hero .btn::before,.cfab .ic,.chip.best,.tav,.cv{animation:none!important}.btn::before{display:none}.hero-photo{translate:none}}
+@media(prefers-reduced-motion:reduce){.hero::before,.hero::after,.brand i,.sky::after,.hero .btn::before,.cfab .ic,.chip.best,.campus-mark,.cv{animation:none!important}.btn::before{display:none}.hero-photo{translate:none}}
 </style>
 <noscript><style>#splash{display:none!important}</style></noscript>
 
@@ -284,7 +274,7 @@ dialog#reader{max-width:calc(100vw - 1rem);max-height:calc(100dvh - 1rem);overfl
  .hero .hero-copy {position:relative;z-index:1}
 }
 @media(max-width:720px){
- .hero .hero-photo {position:static;width:100%;height:auto;aspect-ratio:1.85;mask-image:linear-gradient(#000 67%,transparent 100%)}
+ .hero .hero-photo {position:static;width:100%;height:auto;max-height:17.5rem;aspect-ratio:2.1;mask-image:linear-gradient(#000 67%,transparent 100%)}
  .hero .hero-copy {margin-top:-.65rem}
 }
 </style>
@@ -325,17 +315,17 @@ html[data-theme=dark] #splash{--sp-bg1:#15466f;--sp-bg2:#0a1c2e;--sp-ink:#e7f3f9
 .sp-orbit i{position:absolute;top:0;left:50%;width:.9rem;height:.9rem;margin:-.45rem 0 0 -.45rem;border-radius:50%;background:var(--sp-acc);box-shadow:0 0 14px var(--sp-acc2)}
 .sp-orbit.o2{inset:15%;border:1px dotted var(--sp-line);animation:sxFade 1s 1.4s backwards,sxSpin 9s linear infinite reverse}
 .sp-orbit.o2 i{width:.55rem;height:.55rem;margin:-.28rem 0 0 -.28rem;background:var(--sp-acc2);box-shadow:0 0 10px var(--sp-acc2)}
-.sp-z{position:absolute;z-index:3;left:66%;top:20%;font:800 calc(var(--s,1)*1.15rem)/1 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--sp-acc);opacity:0;pointer-events:none;animation:sxZ 4.6s ease-in-out var(--d,2s) infinite}
+.sp-z{position:absolute;z-index:3;left:66%;top:20%;font:800 calc(var(--s,1)*1.15rem)/1 var(--heading-font);color:var(--sp-acc);opacity:0;pointer-events:none;animation:sxZ 4.6s ease-in-out var(--d,2s) infinite}
 @keyframes sxZ{0%{opacity:0;transform:translate(0,10px) rotate(-8deg) scale(.6)}22%{opacity:.85}100%{opacity:0;transform:translate(30px,-70px) rotate(14deg) scale(1.15)}}
 
 /* wordmark: huruf muncul satu per satu, lalu bergelombang pelan */
-.sp-word{display:flex;justify-content:center;margin:clamp(.9rem,3vmin,1.6rem) 0 0;font:800 clamp(2.6rem,10vw,4.4rem)/1.1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.05em;color:var(--sp-ink)}
+.sp-word{display:flex;justify-content:center;margin:clamp(.9rem,3vmin,1.6rem) 0 0;font:800 clamp(2.6rem,10vw,4.4rem)/1.1 var(--heading-font);letter-spacing:-.05em;color:var(--sp-ink)}
 .sp-word span{display:inline-block;animation:sxLtr 1.1s cubic-bezier(.16,1,.3,1) calc(1.5s + var(--i,0)*.1s) backwards,sxWave 3.2s ease-in-out calc(3.8s + var(--i,0)*.12s) infinite}
 @keyframes sxLtr{from{opacity:0;transform:translateY(60%) scale(.9);filter:blur(10px)}}
 @keyframes sxWave{0%,38%,100%{translate:0 0}18%{translate:0 -7%}}
 .sp-rule{display:block;width:clamp(60px,18vw,110px);height:4px;border-radius:4px;margin:.5rem auto 0;background:linear-gradient(90deg,var(--sp-acc),var(--sp-acc2));animation:sxRule 1.1s cubic-bezier(.16,1,.3,1) 2.6s backwards}
 @keyframes sxRule{from{transform:scaleX(0);opacity:0}}
-.sp-tag{margin:1rem auto 0;padding:0 1.2rem;max-width:34ch;color:var(--sp-mute);font:600 clamp(.95rem,3.4vw,1.15rem)/1.5 "Plus Jakarta Sans",system-ui,sans-serif;animation:sxUp 1s cubic-bezier(.16,1,.3,1) 2.8s backwards}
+.sp-tag{margin:1rem auto 0;padding:0 1.2rem;max-width:34ch;color:var(--sp-mute);font:600 clamp(.95rem,3.4vw,1.15rem)/1.5 var(--font);animation:sxUp 1s cubic-bezier(.16,1,.3,1) 2.8s backwards}
 
 /* pemuat: bar halus + persen + pesan bergantian */
 .sp-load{margin-top:clamp(1.4rem,5vmin,2.4rem);width:min(300px,72vw);display:grid;gap:.6rem;animation:sxUp .9s cubic-bezier(.16,1,.3,1) .8s backwards}
@@ -343,12 +333,12 @@ html[data-theme=dark] #splash{--sp-bg1:#15466f;--sp-bg2:#0a1c2e;--sp-ink:#e7f3f9
 .sp-bar i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--sp-acc),var(--sp-acc2));transform:scaleX(0);transform-origin:0 50%;position:relative;overflow:hidden}
 .sp-bar i::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 0 30%,rgba(255,255,255,.7) 50%,transparent 70% 100%);transform:translateX(-100%);animation:sxShine 1.7s ease-in-out infinite}
 @keyframes sxShine{to{transform:translateX(100%)}}
-.sp-meta{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;font:600 .85rem/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--sp-mute);text-align:left}
+.sp-meta{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;font:600 .85rem/1.3 var(--font);color:var(--sp-mute);text-align:left}
 .sp-meta small{font:inherit;min-width:0;transition:opacity .25s,transform .25s}
 .sp-meta small.sw{opacity:0;transform:translateY(4px)}
 .sp-meta b{flex:none;min-width:3.2ch;text-align:right;font-weight:800;font-variant-numeric:tabular-nums;color:var(--sp-ink)}
 
-.sp-skip{position:absolute;z-index:2;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));min-height:44px;padding:.5rem 1.2rem;border-radius:2rem;border:1.5px solid var(--sp-line);background:var(--sp-bg1);color:var(--sp-ink);font:700 .9rem "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;animation:sxFade .8s ease 1.6s backwards;transition:border-color .2s,transform .2s,opacity .2s}
+.sp-skip{position:absolute;z-index:2;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));min-height:44px;padding:.5rem 1.2rem;border-radius:2rem;border:1.5px solid var(--sp-line);background:var(--sp-bg1);color:var(--sp-ink);font:700 .9rem var(--font);cursor:pointer;animation:sxFade .8s ease 1.6s backwards;transition:border-color .2s,transform .2s,opacity .2s}
 .sp-skip:hover{border-color:var(--sp-acc);transform:translateY(-2px)}
 .sp-skip:focus-visible{outline:3px solid var(--sp-acc);outline-offset:2px}
 
@@ -585,7 +575,17 @@ addEventListener("keydown",e=>{if(e.key==="Escape")end()});
 <div class="sec card breath"><div><h2>Susah tidur? Coba napas 4-7-8</h2><p>Tarik napas 4 detik, tahan 7 detik, embuskan 8 detik. Ikuti lingkaran, ulangi beberapa putaran sebelum tidur.</p><button class="btn" id="bb">Mulai latihan</button></div>
 <div class="orbw"><div class="orb" id="orb"></div><b id="bl">Siap?</b></div></div>
 
-<div class="sec"><h2>Dibuat untuk mahasiswa UMS </h2><p>Restify lahir dari kuesioner kesehatan digital di Universitas Muhammadiyah Surakarta.</p><div class="ph"><img loading="lazy" src="public/assets/walidah.jpg" alt="Gedung Induk Siti Walidah UMS dilihat dari udara"><div class="g3" style="gap:1rem"><ul class="el"><li>Kampus UMS, Kartasura, Sukoharjo</li><li>Didukung materi kesehatan masyarakat</li><li>Semangat berprestasi dimulai dari tidur cukup</li></ul><div class="grid" style="grid-template-columns:1fr 1fr"><img loading="lazy" src="public/assets/kampus.jpeg" alt="Logo UMS di depan gedung kampus"><img loading="lazy" src="public/assets/prodi.jpeg" alt="Logo Kesehatan Masyarakat UMS"></div></div></div></div>
+<div class="sec">
+<h2>Dibuat untuk mahasiswa UMS</h2>
+<p>Restify lahir dari kuesioner kesehatan digital di Universitas Muhammadiyah Surakarta.</p>
+<div class="ph campus-info">
+  <img loading="lazy" src="public/assets/walidah.jpg" alt="Gedung Induk Siti Walidah UMS dilihat dari udara">
+  <div class="campus-details">
+    <img class="campus-mark" loading="lazy" src="public/assets/kampus.jpeg" alt="Logo Universitas Muhammadiyah Surakarta">
+    <h3>Program Studi Keperawatan</h3>
+    <ul class="el"><li>Kampus UMS, Kartasura, Sukoharjo</li><li>Semangat berprestasi dimulai dari tidur cukup</li></ul>
+  </div>
+</div></div>
 
 <div class="sec"><h2>Pertanyaan umum</h2>
 <details><summary>Di mana catatan saya disimpan?</summary><p id="faqStorage">Catatan tersimpan di browser ini. Orang lain yang memakai profil browser yang sama dapat membacanya. Unduh salinan atau hapus data lewat Ruangku.</p></details>
@@ -643,24 +643,17 @@ addEventListener("keydown",e=>{if(e.key==="Escape")end()});
 </section>
 
 <section class="view" id="v-proyek" hidden>
-<h2>Ringkasan proyek</h2><p>Brief dari kuesioner Kelompok 5, Kelas D.</p><div class="ph" style="margin:1rem 0 1.5rem"><img loading="lazy" src="public/assets/walidah.jpg" alt="Gedung Induk Siti Walidah UMS dilihat dari udara"><div class="g3" style="gap:.8rem"><h3>Kampus dan program studi </h3><ul class="el"><li>Universitas Muhammadiyah Surakarta</li><li>Kesehatan Masyarakat, terakreditasi unggul</li><li>Fokus: tidur dan aktivitas remaja</li></ul></div></div>
+<h2>Ringkasan proyek</h2><p>Brief dari kuesioner Kelompok 5, Kelas D.</p><div class="ph" style="margin:1rem 0 1.5rem"><img loading="lazy" src="public/assets/walidah.jpg" alt="Gedung Induk Siti Walidah UMS dilihat dari udara"><div class="g3" style="gap:.8rem"><h3>Kampus dan program studi </h3><ul class="el"><li>Universitas Muhammadiyah Surakarta</li><li>Program Studi Keperawatan, <a href="https://keperawatan.ums.ac.id/akreditasi/">terakreditasi Unggul</a></li><li>Fokus: tidur dan aktivitas remaja</li></ul></div></div>
 <div class="grid pj">
-<div class="card"><h3>Masalah yang diselesaikan</h3><p>Meningkatkan kualitas tidur dan aktivitas bergerak pada remaja dan mahasiswa.</p><dl class="kv"><div><dt>Pengguna</dt><dd>Mahasiswa dan remaja</dd></div><div><dt>Platform</dt><dd>Website responsif (desktop dan mobile)</dd></div><div><dt>Luaran</dt><dd>Website dinamis / aplikasi penuh</dd></div><div><dt>Deadline</dt><dd>31 Desember 2026</dd></div></dl></div>
+<div class="card"><h3>Masalah yang diselesaikan</h3><p>Meningkatkan kualitas tidur dan aktivitas bergerak pada remaja dan mahasiswa.</p><dl class="kv"><div><dt>Pengguna</dt><dd>Mahasiswa dan remaja</dd></div><div><dt>Platform</dt><dd>Website responsif (desktop dan mobile)</dd></div><div><dt>Luaran</dt><dd>Website dinamis / aplikasi penuh</dd></div></dl></div>
 <div class="card"><h3>Fitur Restify</h3><ul class="chk2"><li>Artikel edukasi kesehatan</li><li>Pencatatan harian</li><li>Pengaturan target pribadi</li><li>Grafik hasil pencatatan</li></ul></div>
 <div class="card"><h3>User flow</h3><ol class="flow"><li>Buka website</li><li>Buka Catatan</li><li>Isi jurnal harian</li><li>Lihat hasil dan saran</li></ol></div>
 <div class="card"><h3>Status tim</h3><dl class="kv"><div><dt>Desain UI/UX</dt><dd>Sudah dirancang</dd></div><div><dt>Materi kesehatan</dt><dd>Sedang dikumpulkan</dd></div><div><dt>Peran</dt><dd>Content and Health Researcher</dd></div><div><dt>Bantuan teknis</dt><dd>Desain di Figma, coding frontend, hosting</dd></div></dl></div>
 <div class="card"><h3>Privasi</h3><p>Gunakan perangkat pribadi untuk mencatat. Di menu Ruangku kamu bisa mengunduh jurnal atau menghapus catatan dan pengaturan.</p></div>
-</div>
-<div class="grid" style="margin-top:1rem">
-<div class="card"><h3>Hitung mundur deadline</h3><div class="stat"><b id="cd">-</b><span>menuju 31 Desember 2026</span></div></div>
 <div class="card"><h3>Pengalaman HTML, CSS, JavaScript</h3><p>Tim menilai dirinya 1 dari 5, jadi desain dan frontend butuh pendampingan.</p><div class="meter" role="img" aria-label="Level 1 dari 5"><i style="--w:20%"></i></div></div></div>
 <h3 style="margin-top:2rem">Tahapan pengerjaan</h3><p>Klik atau tekan Enter pada tahap untuk menandainya selesai.</p>
 <div class="meter" style="margin-bottom:1rem"><i id="pm" style="--w:0%"></i></div>
 <ol class="flow" id="ph"></ol></section>
-
-<section class="view" id="v-tim" hidden>
-<h2>Tim Restify</h2><p>Kelompok 5, Kelas D. Empat orang di balik Restify.</p><div class="tim" id="timGrid"></div>
-</section>
 
 <section class="view" id="v-ruangku" hidden>
 <h2>Ruangku</h2><div id="rkBody"></div>
@@ -683,9 +676,18 @@ addEventListener("keydown",e=>{if(e.key==="Escape")end()});
 <a href="https://x.com/umsofficialid" aria-label="X UMS" title="X UMS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" width="24" height="24"><path fill="currentColor" fill-rule="evenodd" d="M3 3h5.65l4.5 6.01L18.4 3h2.1l-6.36 7.29L21.95 21h-5.62l-4.97-6.74L5.46 21H3.33l7.03-8.03zm2.97 1.5L17.1 19.47h1.9L7.88 4.5z"/></svg></a>
 <a href="https://whatsapp.com/channel/0029VaHanV3EQIakmnXq730U" aria-label="Saluran WhatsApp UMS" title="Saluran WhatsApp UMS" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" width="24" height="24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 21l1.28-4.64a9 9 0 1 1 3.44 3.39Z"/><path fill="currentColor" d="M8.25 7.28q.34-.35.77-.34h.65q.4 0 .59.49l.94 2.2q.12.34-.1.65l-.74.93q-.2.23-.02.53a8.2 8.2 0 0 0 3.47 3q.32.14.53-.1l.99-1.19q.19-.24.53-.1l2.17 1.04q.3.14.26.56c-.14 1.9-1.94 2.68-3.5 2.17a12.36 12.36 0 0 1-7.03-5.87q-1.13-2.25.49-3.97Z"/></svg></a>
 </div></div>
-<div><h3>Menu</h3><ul><li><a href="#beranda">Beranda</a></li><li><a href="#edukasi">Edukasi</a></li><li><a href="#catatan">Catatan</a></li><li><a href="#hasil">Hasil</a></li><li><a href="#proyek">Proyek</a></li><li><a href="#tim">Tim</a></li></ul></div>
+<div><h3>Menu</h3><ul><li><a href="#beranda">Beranda</a></li><li><a href="#edukasi">Edukasi</a></li><li><a href="#catatan">Catatan</a></li><li><a href="#hasil">Hasil</a></li><li><a href="#proyek">Proyek</a></li></ul></div>
 <div class="loc"><h3>Lokasi</h3><p>Universitas Muhammadiyah Surakarta<br><small>Jl. Ahmad Yani, Pabelan, Kartasura, Sukoharjo, Jawa Tengah</small></p><iframe title="Peta lokasi Universitas Muhammadiyah Surakarta" src="https://www.google.com/maps?q=Universitas+Muhammadiyah+Surakarta,+Pabelan,+Kartasura&amp;hl=id&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="map" href="https://www.google.com/maps/search/?api=1&query=Universitas+Muhammadiyah+Surakarta" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> Buka di Google Maps</a></div>
-</div><p class="fb2">© 2026 Restify, Kelompok 5 Kelas D. Alat bantu edukasi, bukan pengganti diagnosis atau saran dokter.</p></footer>
+</div>
+<details id="kredit">
+<summary>Kredit foto galeri</summary>
+<ul>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Solo_Car_Free_Day_1.jpg">Jalan kaki di Solo</a> oleh Christophe95 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Ukuran diperkecil dan format diubah ke WebP.</li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Landscape_Gedung_Siti_Walidah_UMS.jpg">Gedung Siti Walidah</a> dan <a href="https://commons.wikimedia.org/wiki/File:Gedung_Edutorium_UMS.jpg">Edutorium UMS</a> oleh Yntskr · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+  <li><a href="https://unsplash.com/photos/a-person-running-on-a-beach-yt_KEPgJ8i8">Lari di Pantai Ancol</a> oleh Adrian Siaril · <a href="https://unsplash.com/license">Lisensi Unsplash</a>.</li>
+</ul>
+</details>
+<p class="fb2">© 2026 Restify, Kelompok 5 Kelas D. Alat bantu edukasi, bukan pengganti diagnosis atau saran dokter.</p></footer>
 
 <script src="public/asisten.js"></script>
 <script src="public/jurnal.js"></script>
@@ -848,14 +850,8 @@ function renderRuangku(){const u=me(),b=$("#rkBody");if(!u){b.innerHTML=gate("Ru
  $("#rreset").onclick=()=>{db.users[0]={...db.users[0],prefs:{}};renderRuangku();applyPrefs()};
  $("#rdl").onclick=()=>{const x=me(),blob=new Blob([JSON.stringify({profil:{nama:x.nama,email:x.email,usia:x.usia,gender:x.gender,kontak:x.kontak,keluhan:x.keluhan},preferensi:prefsOf(x),catatan:db.logs.map(({uid,...l})=>l)},null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="data-restify.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
  $("#rdel").onclick=async()=>{if(!confirm(isGuest()?"Hapus semua catatan dan pengaturan tamu di browser ini?":"Hapus akun dan semua catatan secara permanen? Tindakan ini tidak bisa dibatalkan."))return;try{await api("/api/me",{method:"DELETE"});resetAll()}catch(e){alert(e.message)}}}
-let TIM=[{nama:"Anggota 1",peran:"Content and Health Researcher",ig:"",tt:"",foto:""},{nama:"Anggota 2",peran:"UI/UX Designer",ig:"",tt:"",foto:""},{nama:"Anggota 3",peran:"Frontend Developer",ig:"",tt:"",foto:""},{nama:"Anggota 4",peran:"Backend and Database",ig:"",tt:"",foto:""}];
-function renderTim(){const g=$("#timGrid");if(!g)return;
- const so=(m,k,ic,base)=>{const h=(m[k]||"").replace(/^@/,"");return h?`<a class="soc2" href="${base}${encodeURIComponent(h)}" target="_blank" rel="noopener" aria-label="${k==="ig"?"Instagram":"TikTok"} ${esc(m.nama)}"><svg class="ic" aria-hidden="true"><use href="#i-${ic}"/></svg><span>@${esc(h)}</span></a>`:`<span class="soc2 off"><svg class="ic" aria-hidden="true"><use href="#i-${ic}"/></svg><span>Belum diisi</span></span>`};
- g.innerHTML=TIM.map(m=>{const ini=m.nama.split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join("").toUpperCase(),av=m.foto?`<img class="tav" src="${esc(m.foto)}" data-ini="${esc(ini)}" alt="Foto ${esc(m.nama)}" referrerpolicy="no-referrer" loading="lazy">`:`<span class="tav ini" aria-hidden="true">${esc(ini)}</span>`;
-  return`<article class="card tm">${av}<h3>${esc(m.nama)}</h3><p class="tr">${esc(m.peran)}</p><div class="tsoc">${so(m,"ig","ig","https://www.instagram.com/")}${so(m,"tt","tt","https://www.tiktok.com/@")}</div></article>`}).join("");g.querySelectorAll("img.tav").forEach(im=>im.onerror=()=>{const x=document.createElement("span");x.className="tav ini";x.setAttribute("aria-hidden","true");x.textContent=im.dataset.ini;im.replaceWith(x)})}
-
 function navUpd(){$("#adminLink").hidden=me()?.role!=="admin";$("#navAkun span").textContent=isGuest()&&googleAvailable?"Masuk":"Profil"}
-const R={beranda:()=>{},edukasi:()=>renderArts(),catatan:renderCat,hasil:renderHasil,proyek:()=>{},admin:renderAdmin,akun:renderAkun,ruangku:renderRuangku,tim:renderTim};
+const R={beranda:()=>{},edukasi:()=>renderArts(),catatan:renderCat,hasil:renderHasil,proyek:()=>{},admin:renderAdmin,akun:renderAkun,ruangku:renderRuangku};
 function route(){let k=location.hash.slice(1);if(!Object.hasOwn(R,k)||(k==="admin"&&me()?.role!=="admin"))k="beranda";
  $$(".view").forEach(v=>v.hidden=v.id!=="v-"+k);
  $$("nav a,#navAkun").forEach(a=>a.getAttribute("href")==="#"+k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
@@ -920,7 +916,7 @@ document.addEventListener("logsaved",()=>{confetti();toast("Catatan disimpan. Ma
 function hasilX(){const u=me();if(!u||u.role==="admin")return;const L=mine().slice(0,7);if(!L.length)return;
  const aS=avg(L.map(dur)),aQ=avg(L.map(l=>l.kual)),aA=avg(L.map(l=>l.aktif)),sc=Math.round(Math.min(aS/tgtT(),1)*50+aQ/5*30+Math.min(aA/(tgtA()||1),1)*20),lab=sc>=80?"Sangat baik":sc>=60?"Cukup baik":"Perlu perbaikan";
  const bd=[[aS>=7,"<svg class='ic'><use href='#i-moon'/></svg> Tidur 7 jam atau lebih"],[aA>=30,"<svg class='ic'><use href='#i-run'/></svg> Aktif 30 menit atau lebih"],[aQ>=4,"<svg class='ic'><use href='#i-star'/></svg> Kualitas tidur baik"],[L.length>=7,"<svg class='ic'><use href='#i-cal'/></svg> Seminggu penuh tercatat"]].filter(x=>x[0]);
- $("#hasilBody").insertAdjacentHTML("afterbegin",`<div class="card" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;margin-bottom:1rem"><svg viewBox="0 0 120 120" width="140" height="140" role="img" aria-label="Skor ${sc} dari 100"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--line)" stroke-width="12"/><circle id="rg" cx="60" cy="60" r="52" fill="none" stroke="var(--acc)" stroke-width="12" stroke-linecap="round" stroke-dasharray="327" stroke-dashoffset="327" transform="rotate(-90 60 60)" style="animation:none;transition:stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1)"/><text x="60" y="68" text-anchor="middle" data-to="${sc}" style="font:800 30px Bricolage Grotesque,sans-serif;fill:var(--ink)">0</text></svg><div><h3>Skor Restify: ${lab}</h3><p>Gabungan durasi tidur, kualitas, dan aktivitas ${L.length} hari terakhir.</p><div class="row" style="margin:0">${bd.map(x=>`<span class="chip">${x[1]}</span>`).join("")||'<span class="tag">Belum ada lencana. Terus catat.</span>'}</div></div></div>`);
+ $("#hasilBody").insertAdjacentHTML("afterbegin",`<div class="card" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;margin-bottom:1rem"><svg viewBox="0 0 120 120" width="140" height="140" role="img" aria-label="Skor ${sc} dari 100"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--line)" stroke-width="12"/><circle id="rg" cx="60" cy="60" r="52" fill="none" stroke="var(--acc)" stroke-width="12" stroke-linecap="round" stroke-dasharray="327" stroke-dashoffset="327" transform="rotate(-90 60 60)" style="animation:none;transition:stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1)"/><text x="60" y="68" text-anchor="middle" data-to="${sc}" style="font:800 30px var(--heading-font);fill:var(--ink)">0</text></svg><div><h3>Skor Restify: ${lab}</h3><p>Gabungan durasi tidur, kualitas, dan aktivitas ${L.length} hari terakhir.</p><div class="row" style="margin:0">${bd.map(x=>`<span class="chip">${x[1]}</span>`).join("")||'<span class="tag">Belum ada lencana. Terus catat.</span>'}</div></div></div>`);
  setTimeout(()=>{const r=$("#rg");if(r)r.style.strokeDashoffset=327*(1-sc/100)},80)}
 
 /* proyek */
@@ -928,7 +924,6 @@ const PH=["Kumpulkan materi kesehatan","Rancang UI/UX di Figma","Coding frontend
 function phR(){$("#ph").innerHTML=PH.map((p,i)=>`<li role="checkbox" tabindex="0" aria-checked="${pd.includes(i)}" class="${pd.includes(i)?"done":""}" data-i="${i}"><span>${p}</span></li>`).join("");$("#pm").style.setProperty("--w",pd.length/PH.length*100+"%");
  $$("#ph li").forEach(li=>{const t=()=>{const i=+li.dataset.i;pd=pd.includes(i)?pd.filter(x=>x!==i):[...pd,i];try{localStorage.setItem("snp",JSON.stringify(pd))}catch(e){}phR();if(pd.length===PH.length){confetti();toast("Semua tahap selesai!")}};li.onclick=t;li.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}}})}
 phR();
-setInterval(()=>{const ms=new Date("2026-12-31T23:59:59+07:00")-Date.now(),e=$("#cd");if(!e)return;if(ms<=0){e.textContent="Selesai";return}const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60;e.textContent=`${d} hari ${h} j ${m} m`},1000);
 
 /* kait ke router */
 const X={beranda:()=>{renderHi();renderMine()},edukasi:()=>{},catatan:catX,hasil:hasilX};
@@ -943,9 +938,9 @@ const GAL=[
     "cap": "Gedung Induk Siti Walidah UMS"
   },
   {
-    "photo": "public/assets/jalan.jpg",
-    "alt": "Pejalan kaki melintasi jembatan di Jakarta",
-    "cap": "Jalan kaki di Jakarta"
+    "photo": "public/assets/jalan-kaki-solo.webp",
+    "alt": "Warga berjalan kaki di Jalan Slamet Riyadi saat Car Free Day di Solo",
+    "cap": "Jalan kaki di Solo"
   },
   {
     "photo": "public/assets/edutorium.jpg",
