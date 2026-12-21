@@ -177,12 +177,9 @@ footer .map{margin-top:1rem;padding:.55rem .9rem;font-size:.95rem}
 .hero{background:#0a2644}
 @media(max-width:1040px){.hero-photo{object-position:42% 10%}.hero::before{background:linear-gradient(90deg,#0a2644 42%,#0a2644e6 48%,transparent 71%)}}
 @media(max-width:720px){.hero-photo{object-position:50% 5%;mask-image:linear-gradient(black 80%,transparent 100%)}}
-#kredit{width:min(var(--page),100% - 2 * var(--gutter));margin:0 auto;border:0;border-top:1px solid var(--line);border-radius:0;padding:1rem 0}
-#kredit summary{display:flex;justify-content:space-between;font-size:.94rem;color:var(--mute)}
-#kredit ul{display:grid;margin:1rem 0 0;padding-left:1.2rem;gap:.4rem}#kredit li,#kredit p{font-size:.94rem}
-#kredit li a{color:var(--acc);text-decoration:underline;text-decoration-thickness:1px}
-#kredit p{max-width:76ch}
-.gs img{object-position:50% 50%}.gs img[src$="pantai.jpg"]{object-position:50% 95%}
+.gal-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.35rem 1rem}
+.gal-heading a{color:var(--mute);font-size:.875rem;font-weight:600;text-decoration:underline;text-underline-offset:.18em}
+.gs img{object-position:50% 50%}
 
 /* Keep native date and time controls inside their grid tracks on iOS. */
 form:not(#cfm),label.f{grid-template-columns:minmax(0,1fr)}

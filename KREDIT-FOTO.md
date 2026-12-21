@@ -11,10 +11,10 @@ Foto berikut digunakan sesuai [Lisensi Unsplash](https://unsplash.com/license). 
 - [Kamar tidur yang terang di Bali](https://unsplash.com/photos/a-bedroom-with-a-bed-desk-and-chair-Nwedoq8v9G8) oleh MAHZA D'BRATA (`siang.jpg`)
 - [Pejalan kaki di tangga Stasiun Manggarai, Jakarta](https://unsplash.com/photos/a-man-walking-down-a-flight-of-stairs-URVcTqRNaU0) oleh Fahrul Razi (`tangga.jpg`)
 - [Pendaki di Gunung Batur, Bali, saat matahari terbit](https://unsplash.com/photos/silhouetted-hikers-on-a-ridge-overlooking-misty-mountains-at-sunrise-S0cbZcuRvAs) oleh Jayde Keroi (`lari-pagi.jpg`)
-- [Pelari di tepi pantai Ancol, Jakarta Utara](https://unsplash.com/photos/a-person-running-on-a-beach-yt_KEPgJ8i8) oleh Adrian Siaril (`pantai.jpg`)
 
 ## Galeri Solo
 
+- [Jalur di Taman Balekambang, Solo](https://commons.wikimedia.org/wiki/File:Taman_Balekambang_Solo_Tahun_2025.jpg) oleh Sekar Jarwo Soekarno · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi situs dipotong agar jalur taman terlihat dalam bingkai galeri, diperkecil menjadi 1200 × 720 piksel dan dikonversi ke WebP (`taman-balekambang-solo.webp`).
 - [Jalan kaki saat Car Free Day di Jalan Slamet Riyadi, Solo](https://commons.wikimedia.org/wiki/File:Solo_Car_Free_Day_1.jpg) oleh Christophe95 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Versi situs diperkecil menjadi 1280 × 960 piksel dan dikonversi ke WebP (`jalan-kaki-solo.webp`).
 
 ## Kampus UMS
